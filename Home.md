@@ -32,7 +32,8 @@ This is a online auction platform built with React and Spring Boot microservices
 | User Service | Handles registration, login, profiles, and roles |
 | Catalog Service | Manages item listings, categories, and search |
 | Auction Service | Handles bidding logic, real-time updates, anti-sniping |
-| Order Service | Creates orders after auctions end, simulates payment |
+| Order Service | Creates orders after auctions end, manages order lifecycle |
+| Payment Service | Simulates payment |
 | Notification Service | Sends notifications based on auction events |
 
 ## Wiki Navigation
