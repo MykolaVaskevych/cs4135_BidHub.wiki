@@ -1,16 +1,16 @@
-### Auction Platform for CS4135 Project
+### BidHub — Irish Auction Platform
 
 **Overview**
 - [Home](Home)
-- [Application Scenario](Application-Scenario)
-- [Requirements](Requirements)
 
-**Team**
-- [Team & Roles](Team-and-Roles)
-- [Development Guidelines](Development-Guidelines)
-
-**Design**
+**Architecture**
+- [Architecture & Tech Stack](Architecture-&-Tech-Stack)
 - [Architecture Overview](Architecture-Overview)
 - [Database Schema](Database-Schema)
-- [API Design](API-Design)
-- [Event Design](Event-Design)
+
+**Development**
+- [Setup Guide](Setup-Guide)
+- [API Documentation](API-Documentation)
+
+**Project Management**
+- [Meeting Notes & Sprint Planning](Meeting-Notes-&-Sprint-Planning)

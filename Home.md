@@ -1,47 +1,43 @@
-# Auction Platform for CS4135 Project
+# BidHub — Irish Local Auction Platform
 
-## Introduction
+## Overview
 
-This is a online auction platform built with React and Spring Boot microservices. Sellers can list items with timed auctions, bidders compete in real-time, and the platform automatically handles settlement when auctions close.
+**BidHub** is a web-based auction platform for the Irish market, built as a CS4135 Software Architecture group project. Instead of fixed-price classifieds, BidHub uses competitive bidding to determine fair market value — keeping the marketplace fresh, transparent, and engaging.
+
+## Quick Links
+
+| Page | Description |
+|------|-------------|
+| [Architecture & Tech Stack](Architecture-&-Tech-Stack) | System diagram, tech stack, database schema, branch strategy |
+| [Architecture Overview](Architecture-Overview) | Microservices design and service communication |
+| [Database Schema](Database-Schema) | Per-service database schemas with ER diagrams |
+| [Setup Guide](Setup-Guide) | Prerequisites, clone instructions, running locally |
+| [API Documentation](API-Documentation) | All REST endpoints grouped by domain |
+| [Meeting Notes & Sprint Planning](Meeting-Notes-&-Sprint-Planning) | Sprint tasks, meeting minutes, planning |
+
+## Team
+
+| # | Name | Student ID | Role |
+|---|------|------------|------|
+| 1 | Mykola Vaskevych | 22372199 | Full Stack Dev & QA |
+| 2 | Xunze Tan | 24247472 | Leader |
+| 3 | Zitao Zhang | 24247464 | Full Stack Dev |
+| 4 | Zihan Zhuo | 24247456 | Frontend Dev |
+| 5 | _TBD_ | _TBD_ | ??? |
+
+## Repositories
+
+| Repo | Link |
+|------|------|
+| Parent (monorepo) | [cs4135_week2](https://github.com/MykolaVaskevych/cs4135_week2) |
+| Frontend (React + Vite) | [cs4135_week2_frontend](https://github.com/MykolaVaskevych/cs4135_week2_frontend) |
+| Backend (Spring Boot) | [cs4135_week2_backend](https://github.com/MykolaVaskevych/cs4135_week2_backend) |
 
 ## Key Features
 
 - User registration and login with JWT authentication
-- Sellers can create auction listings with starting price, reserve price, and buy-now option
-- Automatic order creation when auctions end
-- Event-driven notifications
-- Admin dashboard for managing users, items, and categories
-
-## Tech Stack
-
-| Layer | Technology |
-|-------|-----------|
-| Frontend | React 19 |
-| Backend | Spring Boot 3, Spring Cloud Gateway |
-| Database | PostgreSQL 18 (one per service) |
-| Messaging | RabbitMQ |
-| Auth | JWT + Spring Security |
-| Infrastructure | Docker Compose |
-
-## Services Overview
-
-| Service | What it does |
-|---------|-------------|
-| API Gateway | Routes all requests, validates JWT tokens |
-| User Service | Handles registration, login, profiles, and roles |
-| Catalog Service | Manages item listings, categories, and search |
-| Auction Service | Handles bidding logic, real-time updates |
-| Order Service | Creates orders after auctions end, manages order lifecycle |
-| Payment Service | Simulates payment |
-| Notification Service | Sends notifications based on auction events |
-
-## Wiki Navigation
-
-- [Application Scenario](Application-Scenario) - Project background and context
-- [Requirements](Requirements) - Functional and non-functional requirements
-- [Team & Roles](Team-and-Roles) - Who does what
-- [Development Guidelines](Development-Guidelines) - Branch strategy, commit rules
-- [Architecture Overview](Architecture-Overview) - System design and diagrams
-- [Database Schema](Database-Schema) - Table structures per service
-- [API Design](API-Design) - Endpoints and DTOs
-- [Event Design](Event-Design) - RabbitMQ events and flows
+- Sellers create timed auction listings (1–7 days) with starting price, reserve price, and buy-now option
+- Buyers browse, search, filter, and competitively bid on items
+- Wallet system with mock top-ups and transparent transaction history
+- In-app notifications for outbid, auction ended, new bids
+- Admin dashboard for managing users, categories, and content moderation
