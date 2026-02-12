@@ -56,7 +56,7 @@
 ## Meeting 1 — Kickoff
 
 **Date:** Week 1
-**Attendees:** Mykola, Xunze, Zitao, Zihan
+**Attendees:** Mykola, Xunze, Zitao, Zihan, Oliver
 **Duration:** ~1 hour
 
 ### Agenda
