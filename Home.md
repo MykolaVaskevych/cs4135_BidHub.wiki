@@ -29,9 +29,9 @@
 
 | Repo | Link |
 |------|------|
-| Parent (monorepo) | [cs4135_week2](https://github.com/MykolaVaskevych/cs4135_week2) |
-| Frontend (React + Vite) | [cs4135_week2_frontend](https://github.com/MykolaVaskevych/cs4135_week2_frontend) |
-| Backend (Spring Boot) | [cs4135_week2_backend](https://github.com/MykolaVaskevych/cs4135_week2_backend) |
+| Parent (monorepo) | [cs4135_BidHub](https://github.com/MykolaVaskevych/cs4135_BidHub) |
+| Frontend (React + Vite) | [cs4135_BidHub_frontend](https://github.com/MykolaVaskevych/cs4135_BidHub_frontend) |
+| Backend (Spring Boot) | [cs4135_BidHub_backend](https://github.com/MykolaVaskevych/cs4135_BidHub_backend) |
 
 ## Key Features
 
