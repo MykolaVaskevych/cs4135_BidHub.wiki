@@ -41,7 +41,7 @@ graph TD
 | API Gateway | Routing, JWT validation, CORS | - |
 | User Service | Auth, profiles, roles (ADMIN/SELLER/BIDDER), addresses | user_db |
 | Catalog Service | Item listings, categories, search, watchlist | catalog_db |
-| Auction Service | Bidding, anti-sniping, real-time updates (SSE or WebSocket) | auction_db |
+| Auction Service | Bidding, real-time updates (SSE or WebSocket) | auction_db |
 | Order Service | Post-auction order creation, order lifecycle management | order_db |
 | Payment Service | Mock payment processing, payment status tracking | payment_db |
 | Notification Service | Consumes MQ events, notifications | notification_db |
