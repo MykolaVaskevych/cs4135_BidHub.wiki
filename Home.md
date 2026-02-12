@@ -31,7 +31,7 @@ This is a online auction platform built with React and Spring Boot microservices
 | API Gateway | Routes all requests, validates JWT tokens |
 | User Service | Handles registration, login, profiles, and roles |
 | Catalog Service | Manages item listings, categories, and search |
-| Auction Service | Handles bidding logic, real-time updates, anti-sniping |
+| Auction Service | Handles bidding logic, real-time updates |
 | Order Service | Creates orders after auctions end, manages order lifecycle |
 | Payment Service | Simulates payment |
 | Notification Service | Sends notifications based on auction events |
