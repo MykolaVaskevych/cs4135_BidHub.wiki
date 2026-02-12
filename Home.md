@@ -8,7 +8,6 @@ This is a online auction platform built with React and Spring Boot microservices
 
 - User registration and login with JWT authentication
 - Sellers can create auction listings with starting price, reserve price, and buy-now option
-- Real-time bidding with anti-sniping protection
 - Automatic order creation when auctions end
 - Event-driven notifications
 - Admin dashboard for managing users, items, and categories
