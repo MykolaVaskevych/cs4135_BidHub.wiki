@@ -11,8 +11,9 @@ graph TD
     Order["Order Service"]
     Payment["Payment Service"]
     Notification["Notification Service"]
+    Delivery["Delivery/Escrow Service"]
+    Admin["Admin Service"]
     MQ["RabbitMQ"]
-
     Frontend -->|HTTP| Gateway
     Gateway -->|route| User
     Gateway -->|route| Catalog
@@ -20,31 +21,35 @@ graph TD
     Gateway -->|route| Order
     Gateway -->|route| Payment
     Gateway -->|route| Notification
-
+    Gateway -->|route| Delivery
+    Gateway -->|route| Admin
     Auction -->|REST| Catalog
     Order -->|REST| User
     Order -->|REST| Catalog
     Order -->|REST| Payment
-
+    Delivery -->|REST| Order
+    Delivery -->|REST| Payment
     Auction -->|publish events| MQ
     Order -->|publish events| MQ
     Payment -->|publish events| MQ
     MQ -->|consume| Notification
     MQ -->|consume| Order
     MQ -->|consume| Catalog
+    MQ -->|consume| Delivery
 ```
 
 ## Services
-
 | Service | Responsibility | Database |
 |---------|---------------|----------|
 | API Gateway | Routing, JWT validation, CORS | - |
-| User Service | Auth, profiles, roles (ADMIN/SELLER/BIDDER), addresses | user_db |
+| User Service | Auth, profiles, roles (User, Admin), addresses | user_db |
 | Catalog Service | Item listings, categories, search, watchlist | catalog_db |
-| Auction Service | Bidding, real-time updates (SSE or WebSocket) | auction_db |
+| Auction Service | Bidding, real-time updates (SSE) | auction_db |
 | Order Service | Post-auction order creation, order lifecycle management | order_db |
-| Payment Service | Mock payment processing, payment status tracking | payment_db |
+| Payment Service | Wallet system, mock top-ups, transaction history | payment_db |
 | Notification Service | Consumes MQ events, notifications | notification_db |
+| Delivery/Escrow Service | Delivery coordination, escrow fund management | delivery_db |
+| Admin Service | User management, category management, content moderation | admin_db |
 
 ## Communication
 
