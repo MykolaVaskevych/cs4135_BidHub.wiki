@@ -22,18 +22,16 @@
 | `archlinux-java` | JDK switching (Arch Linux) |
 
 ## Clone the Project
-
 ```bash
 # Clone with submodules (recommended)
-git clone --recurse-submodules git@github.com:MykolaVaskevych/cs4135_week2.git
-cd cs4135_week2
+git clone --recurse-submodules git@github.com:MykolaVaskevych/cs4135_BidHub.git
+cd cs4135_BidHub
 
 # Or if already cloned without submodules
 git submodule update --init --recursive
 ```
 
 ## Install Git Hooks
-
 ```bash
 # In the parent repo root
 lefthook install
@@ -42,9 +40,8 @@ lefthook install
 This sets up automatic submodule updates on `post-checkout` and `post-merge`.
 
 ## Running the Frontend
-
 ```bash
-cd frontend
+cd cs4135_frontend
 npm install
 npm run dev
 ```
@@ -63,9 +60,8 @@ The dev server starts at **http://localhost:5173** with hot module replacement.
 | `npx playwright test` | Run E2E tests |
 
 ## Running the Backend
-
 ```bash
-cd backend
+cd cs4135_backend
 ./mvnw spring-boot:run
 ```
 
@@ -86,17 +82,15 @@ The API starts at **http://localhost:8080**. By default, it uses an in-memory H2
 ### Backend — Spotless + Google Java Format
 
 Spotless runs automatically in CI. To check/fix locally:
-
 ```bash
-cd backend
+cd cs4135_backend
 ./mvnw spotless:check   # check for violations
 ./mvnw spotless:apply   # auto-format
 ```
 
 ### Frontend — ESLint
-
 ```bash
-cd frontend
+cd cs4135_frontend
 npm run lint       # check for violations
 npm run lint:fix   # auto-fix
 ```
@@ -107,7 +101,6 @@ API collections are stored in the `docs/` or `bruno/` folder (if configured). To
 
 1. Open Bruno GUI and import the collection
 2. Or run from CLI:
-
 ```bash
 npx @usebruno/cli run --env dev
 ```
@@ -115,9 +108,8 @@ npx @usebruno/cli run --env dev
 ## Working with Submodules
 
 ### Making Changes in a Submodule
-
 ```bash
-cd frontend   # or backend
+cd cs4135_frontend   # or cs4135_backend
 git checkout development
 # make changes...
 git add .
@@ -128,16 +120,14 @@ git push origin development
 ### Updating the Parent Repo
 
 After committing in a submodule, update the parent pointer:
-
 ```bash
 cd ..   # back to parent repo root
-git add frontend   # or backend
+git add cs4135_frontend   # or cs4135_backend
 git commit -m "Update frontend submodule"
 git push origin development
 ```
 
 ### Pulling Latest (All Repos)
-
 ```bash
 git pull --recurse-submodules
 git submodule update --remote --merge
@@ -146,7 +136,6 @@ git submodule update --remote --merge
 ## Deployment
 
 Create a PR from `development` → `main`. CI must pass before merge.
-
 ```bash
 gh pr create --base main --head development
 ```
