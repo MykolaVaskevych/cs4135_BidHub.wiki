@@ -4,7 +4,6 @@
 - [Home](Home)
 
 **Architecture**
-- [Architecture & Tech Stack](Architecture-&-Tech-Stack)
 - [Architecture Overview](Architecture-Overview)
 
 **Development**
